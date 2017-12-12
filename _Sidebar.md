@@ -1,6 +1,6 @@
 ** Projekt wiki!**
 
-* [home](https://github.com/4it115random/projekt/wiki)
+* [Home](https://github.com/4it115random/projekt/wiki)
 
 **Document structure**
 
