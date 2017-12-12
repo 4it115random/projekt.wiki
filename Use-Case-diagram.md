@@ -1,0 +1,1 @@
+Ukázka nášho UC diagramu: 
