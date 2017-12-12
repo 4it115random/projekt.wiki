@@ -1,4 +1,4 @@
-** Projekt wiki!**
+**Project wiki**
 
 * [Home](https://github.com/4it115random/projekt/wiki)
 
