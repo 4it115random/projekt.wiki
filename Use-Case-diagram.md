@@ -1,1 +1,1 @@
-Ukázka nášho UC diagramu: 
+![](https://i.imgur.com/F5tFJ8n.png)
