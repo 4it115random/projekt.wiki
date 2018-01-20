@@ -2,6 +2,12 @@
 
 
 ## Tým Random
+  * Marcel Češelka (UC diagramy a popis UC)
+  * Narek Davtyan (UC diagramy a návrh UI)
+  * Jan Chleborád (Konvence pro práci v týmu a popis UC)
+  * Barbora Mlejnková (Class diagramy)
+  * Jan Smitka (Návrh databáze)
+  * Juraj Szucs (Návrh UI)
 
 ## Role v rámci aplikace
 A. Správce aplikace bude moct vytvořit (upravit) event
