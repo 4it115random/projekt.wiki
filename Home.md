@@ -1,6 +1,5 @@
-Projekt Týmu RANDOM. 
+# Návrh řešení IS pro rezervace a prodej lístků
 
-### 1)      IS pro rezervování a prodej lístků do kina, koncert, fotbal, hokej aj.
 a.       Správce aplikace bude moct vytvořit (upravit) event
 * Přihlášení do systému
 * Místo konání
