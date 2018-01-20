@@ -1,5 +1,3 @@
-# Týmová pravidla
-
 ## Role v týmu
 Všichni členové týmu se na práci podílejí pokud možno stejným dílem, ale každý má navíc svou specifickou roli nejlépe odpovídající jeho schopnostem.
 ## Zodpovědnost
