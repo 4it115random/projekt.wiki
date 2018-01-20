@@ -1,4 +1,4 @@
-# Návrh řešení IS pro rezervace a prodej lístků
+# IS pro rezervace a prodej lístků
 
 
 ## Tým Random
