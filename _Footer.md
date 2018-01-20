@@ -1,1 +1,1 @@
-                                                     4IT115 - Tým RANDOM
+4IT115 - Tým RANDOM
