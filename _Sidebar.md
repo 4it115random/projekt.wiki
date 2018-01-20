@@ -10,3 +10,4 @@
 * [Flowchart](https://github.com/4it115random/projekt/wiki/UI-flowchart)
 * [UC diagram](https://github.com/4it115random/projekt/wiki/Use-Case-diagram)
 * [Wireframes](https://github.com/4it115random/projekt/wiki/Wireframes)
+* [Týmová pravidla](https://github.com/4it115random/projekt/wiki/Tymova-Pravidla)
