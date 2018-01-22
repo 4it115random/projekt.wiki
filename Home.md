@@ -9,7 +9,7 @@
   * Jan Smitka (Návrh databáze)
   * Juraj Szucs (Návrh UI)
 
-## Role v rámci aplikace
+## Role a funkcionality v rámci aplikace
 A. Správce aplikace bude moct vytvořit (upravit) event
   * Přihlášení do systému
   * Místo konání
