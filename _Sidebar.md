@@ -5,7 +5,7 @@
 **Document structure**
 
 * [Use Case Diagram](https://github.com/4it115random/projekt/wiki/Use-Case-diagram)
-* [Use Case Specification](https://github.com/4it115random/projekt/wiki/Detail-Use-Casu)
+* [Use Case Specification](https://github.com/4it115random/projekt/wiki/Use-Case-Specifikace)
 * [Flowchart Diagram](https://github.com/4it115random/projekt/wiki/UI-flowchart)
 * [Class diagram](https://github.com/4it115random/projekt/wiki/Class-Diagram)
 * [Packages](https://github.com/4it115random/projekt/wiki/Packages)
