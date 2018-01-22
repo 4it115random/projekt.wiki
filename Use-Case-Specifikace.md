@@ -1,4 +1,4 @@
 ## Definice aktérů
-![](https://i.imgur.com/u38q1Xp.png)
+![](https://i.imgur.com/4w6mV2w.png)
 ## Use Case specifikace
 ![](https://i.imgur.com/GjRrALE.png)
