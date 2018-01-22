@@ -3,6 +3,8 @@
 ## Use Case specifikace
 ![](https://i.imgur.com/GjRrALE.png)
 
-![]
+![](https://i.imgur.com/RsgiwwU.png)
+
+![](https://i.imgur.com/9mjU328.png)
 
 ![](https://i.imgur.com/e1dLlI9.png)
