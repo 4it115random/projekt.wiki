@@ -5,4 +5,4 @@
 
 ![](https://i.imgur.com/KomA2Jh.png)
 
-![][Imgur](https://i.imgur.com/e1dLlI9.png)
+![](https://i.imgur.com/e1dLlI9.png)
