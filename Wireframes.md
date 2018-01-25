@@ -1,6 +1,5 @@
 # Wireframes
 
-(Wireframy jsou trošičku pozměněné, konečná úprava až to budeme mít hotový a podle toho co tam všechno dáme)
 
 ![](https://i.imgur.com/7IPQvPq.png)
 
