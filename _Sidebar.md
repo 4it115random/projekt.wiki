@@ -9,5 +9,4 @@
 * [Flowchart Diagram](https://github.com/4it115random/projekt/wiki/UI-flowchart)
 * [Class diagram](https://github.com/4it115random/projekt/wiki/Class-Diagram)
 * [Wireframes](https://github.com/4it115random/projekt/wiki/Wireframes)
-* [Database Design](https://github.com/4it115random/projekt/wiki/Database-Design)
 * [Team rules](https://github.com/4it115random/projekt/wiki/Týmová-pravidla)
